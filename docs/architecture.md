@@ -36,6 +36,7 @@ Current kernel:
 - `lossless-memory`
 - `soul-document`
 - `clean-and-pivot`
+- `matter-before-meaning`
 
 ### Lenses
 
@@ -96,4 +97,3 @@ Good plugin/tool candidates:
 - create or refresh a soul document.
 
 The plugin should serve the substrate. It should not become the substrate.
-

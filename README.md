@@ -31,6 +31,7 @@ The project may later become a plugin, runtime, or larger cross-engine substrate
 - `lossless-memory`: preserve durable continuity through composting.
 - `soul-document`: maintain a living self-description for durable contexts.
 - `clean-and-pivot`: archive dead weight and treat blockers as directional signal.
+- `matter-before-meaning`: witness shared reality before claiming files, git, installs, deployment, deletion, or completion.
 
 ## Working Principle
 
@@ -45,3 +46,6 @@ That means:
 5. Act only where action preserves the living shape.
 6. Compost what has served.
 
+## First Handle
+
+Start with [docs/field-guide.md](docs/field-guide.md) when the project feels disorienting. It explains the difference between repo, skill, lens, plugin, and tool in plain language.
